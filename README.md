@@ -2,7 +2,7 @@
 
 # Hola, soy Jose Salirrosas 👋
 
-**Creo aplicaciones web, de escritorio y móviles para resolver problemas reales**
+**aplicaciones web, de escritorio y móviles para resolver problemas reales**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-222?style=for-the-badge&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-222?style=for-the-badge&logo=typescript)
@@ -14,7 +14,7 @@
 
 ---
 
-## 🎓 Mi empresa: EDUKUI
+## 🎓 Conoce: EDUKUI
 
 ### [KUI, plataforma LMS para colegios](https://kuiweb.com)
 
