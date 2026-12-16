@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Jose Salirrosas
+# Hola,
 
 **aplicaciones web, de escritorio y móviles para resolver problemas reales**
 
