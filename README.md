@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Jose Salirrosas 👋
+# Hola, soy Jose Salirrosas
 
 **aplicaciones web, de escritorio y móviles para resolver problemas reales**
 
@@ -14,24 +14,30 @@
 
 ---
 
-## 🎓 Conoce: EDUKUI
+## Conoce: EDUKUI
+
+<img src="img/kui-mascota.webp" align="right" width="220" alt="Mascota de KUI">
+
+<a href="https://kuiweb.com"><img src="img/kui-logo.png" width="150" alt="Logo de KUI"></a>
 
 ### [KUI, plataforma LMS para colegios](https://kuiweb.com)
 
 Matrícula, notas, asistencia, pagos y comunicación con las familias en un solo lugar.
 Cobro de pensiones en línea con Culqi (tarjeta y Yape). Hecha para colegios del Perú y Latinoamérica.
 
-[![Visitar](https://img.shields.io/badge/🌐_Visitar-kuiweb.com-0078d4?style=for-the-badge)](https://kuiweb.com)
+[![Visitar](https://img.shields.io/badge/Visitar-kuiweb.com-fc6500?style=for-the-badge)](https://kuiweb.com)
 
-## ⭐ Proyecto open source
+<br clear="all">
 
-### [⚡ PELAO TWEAKER](https://github.com/josesalber/pelao-tweaker)
+## Proyecto open source
+
+### [PELAO TWEAKER](https://github.com/josesalber/pelao-tweaker)
 
 Optimizador gratis y open source para Fortnite y Windows: FPS, input lag y ping. Hecho en Rust y Tauri.
 
-[![Descargar](https://img.shields.io/badge/⬇_Descargar-Windows-ff5a36?style=for-the-badge)](https://github.com/josesalber/pelao-tweaker/releases/latest)
+[![Descargar](https://img.shields.io/badge/Descargar-Windows-ff5a36?style=for-the-badge)](https://github.com/josesalber/pelao-tweaker/releases/latest)
 
-## 🧰 En qué he trabajado
+## En qué he trabajado
 
 | Proyecto | Qué es |
 |---|---|
